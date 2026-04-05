@@ -1,0 +1,7 @@
+node_modules
+.next
+.wxt
+dist
+coverage
+*.tsbuildinfo
+.DS_Store

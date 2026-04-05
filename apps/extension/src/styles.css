@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #101820;
+  --panel: #18222e;
+  --panel-strong: #213041;
+  --border: rgba(255, 255, 255, 0.1);
+  --accent: #ff7a59;
+  --accent-strong: #ff623c;
+  --ink: #f7f8fb;
+  --muted: #9fb0c3;
+  --success: #44b89d;
+  --warning: #ffd166;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel-strong: var(--panel-strong);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+}
+
+body {
+  min-width: 360px;
+  background:
+    radial-gradient(circle at top left, rgba(255, 122, 89, 0.16), transparent 30%),
+    radial-gradient(circle at 80% 0%, rgba(68, 184, 157, 0.18), transparent 25%),
+    linear-gradient(180deg, #0f151c 0%, #121a23 100%);
+  color: var(--ink);
+  font-family: "Pretendard Variable", "SUIT Variable", "Avenir Next", "Segoe UI", sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}

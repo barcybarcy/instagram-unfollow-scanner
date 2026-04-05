@@ -1,0 +1,21 @@
+{
+  "extends": "./tsconfig.base.json",
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/site"
+    },
+    {
+      "path": "./apps/extension"
+    },
+    {
+      "path": "./packages/shared-types"
+    },
+    {
+      "path": "./packages/core"
+    },
+    {
+      "path": "./packages/instagram-parser"
+    }
+  ]
+}
